@@ -12,15 +12,14 @@ This guide will walk you through how to host a static website with a custom doma
 The storage bucket is where you will store all static files for your website. This task explains how to create a storage bucket. 
 
 ### Prerequisites 
-To complete this task, you will need an active GCP account and a custom domain name registered to you.
+You will need an active GCP account and a custom domain name registered to you.
 
 ### Steps
 1. Navigate to console.cloud.google.com to login to your account. 
 1. On the left side navigation bar scroll down to the Storage section and click on “Storage.”
 1. In the Storage Browser page, click “Create Bucket.”
 1. Name the bucket your domain name or subdomain.
-1. Click “Continue.”
-![](https://lh3.googleusercontent.com/f9KblFCdFv3irtnmJKVgkhmHeJjR46RQIQIkIa-0Zmu45kEcErvLQX0gQNk_DgwQuEm6NI49HdaPJKmk-Um1UPaHL9ZF4V651ZoX2xcP6JOw8DkpFJLt4pCRoKKx4kMlA27dqZbQ)
+1. Click “Continue.” ![](https://lh3.googleusercontent.com/f9KblFCdFv3irtnmJKVgkhmHeJjR46RQIQIkIa-0Zmu45kEcErvLQX0gQNk_DgwQuEm6NI49HdaPJKmk-Um1UPaHL9ZF4V651ZoX2xcP6JOw8DkpFJLt4pCRoKKx4kMlA27dqZbQ)
 1. Select Multi-Regional storage class.
 1. Click “Continue.”
 1. Choose a default storage class. 
@@ -31,12 +30,12 @@ To complete this task, you will need an active GCP account and a custom domain n
 
 Once your bucket is created, it should be listed on the Storage Browser page. 
 
-## Task 2: Configuring a storage bucket
+## Task 2: Configuring a Storage Bucket
 ### Summary
 In order for your site’s pages and files to be accessed via the internet, you will need to change the storage bucket’s default permissions and settings. This tasks explains how to configure a storage bucket to make it accessible from the internet. 
 
 ### Prerequisites 
-To complete this task you will need to already have created a GCP storage bucket that has the same name as your custom domain. 
+You will need to already have created a GCP storage bucket that has the same name as your custom domain. 
 
 ### Steps
 1. Navigate to your GCP storage browser.
@@ -47,12 +46,12 @@ To complete this task you will need to already have created a GCP storage bucket
 1. Select permission as “Storage Object Viewer.”
 1. Click on “Add” to save.
 
-## Task 3: Uploading files to a storage bucket
+## Task 3: Uploading Files to a Storage Bucket
 ### Summary
 This task explains how to upload HTML, CSS, JavaScript, and image and document files to a GCP storage bucket. 
 
 ### Prerequisites 
-To complete this task you will need to already have created a GCP storage bucket that has the same name as your custom domain. 
+You will need to already have created a GCP storage bucket that has the same name as your custom domain. 
 
 ### Steps
 1. Navigate to your GCP storage browser. 
@@ -62,12 +61,12 @@ To complete this task you will need to already have created a GCP storage bucket
 
 The file should now be listed in the “Bucket details” page.
 
-## Task 4: Pointing a custom domain to Google Cloud Storage
+## Task 4: Pointing a Custom Domain to Google Cloud Storage
 ### Summary
 Static sites in Google Cloud have a default URL. This task explains how to point a custom domain to a GCP storage bucket. 
 
 ### Prerequisites
-To complete this task you will need a verified custom domain, a GCP storage bucket with the same name as the custom domain. For explanatory purposes, we will use Google Domains as the domain registrar. 
+You will need a verified custom domain, and a GCP storage bucket with the same name as the custom domain. For explanatory purposes, we will use Google Domains as the domain registrar. 
 
 ### Steps
 1. Go to domains.google.com.
@@ -80,12 +79,12 @@ To complete this task you will need a verified custom domain, a GCP storage buck
 You should be able to navigate to your site via your custom domain. 
 
 
-## Task 5: How to enable SSL on a GCP static site with a custom domain with Cloudflare
+## Task 5: How to Enable SSL on a GCP Static Site with a Custom Domain with Cloudflare
 ### Summary 
 Google Cloud does not enable SSL on a custom domain. If you want your site to be accessible over HTTPS you can route traffic through Cloudflare. This tasks explains how to route a static GCP site through Cloudflare. 
 
 ### Prerequisites
-To complete this task, you will need a working site hosted on GCP and a Cloudflare account. 
+You will need a working site hosted on GCP and a Cloudflare account. 
 
 ### Steps
 1. Login to your Cloudflare account. 
@@ -102,7 +101,7 @@ After approximately 24 hours, the nameserver should be updated.
 
  
 ## Reference 
-The following are guides on how to set-up accounts for the tools used in this documentation: 
+The following are guides on how to set up accounts for the tools used in this documentation: 
  
 * [Getting started with Google Domains](https://support.google.com/domains/answer/3453651?hl=en)
 * [Getting started - Google Cloud Platform](https://cloud.google.com/getting-started/)
