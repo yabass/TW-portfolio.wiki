@@ -25,8 +25,8 @@ You need an iPhone 6 with the calculator application installed.
 
 1. Unlock the phone. 
 1. Look for the “Calculator” icon on your screen. 
-1. Touch the “Calculator” icon to open it.
 ![](https://lh4.googleusercontent.com/tNUL44Q5Q4HzsreA_LujZSujhUdPozOb26KzXgYso51FlvLqLODg1AOmypzYxSmfDM9Vp0uWv39Z0rgO4rCosE1e1XuoPP5Wz-nQo37Q3-xLjykuss1OZcCUq2oGDQ_uD_6c0nOX)
+1. Touch the “Calculator” icon to open it.
 1. If the phone is in portrait mode (vertical), you should see a calculator with the basic functions of
 division, multiplication, addition, and subtraction on the far right side of the screen.
 1. To access more advanced functions, rotate the phone 90 degrees to the landscape (horizontal)
